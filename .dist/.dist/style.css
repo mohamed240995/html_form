@@ -1,0 +1,11 @@
+
+.baking{
+    width: 100%;
+}
+.baking .baking-titel{
+text-align: center;
+}
+.baking .baking-card .card{
+display: inline-block;
+width: 30%;
+}
